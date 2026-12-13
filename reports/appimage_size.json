@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-12-13T22:58:41",
+  "artifact": "/tmp/arena/tenants/837ecf71-8c36-48f8-a95b-67c5e22a669e/sessions/b40e7b0c-170f-5e9d-ab61-06feedc818d3/workspace/build8/dist/AnomalyDetector-x86_64.AppImage",
+  "size_mb": 60.3,
+  "limit_mb": 300.0,
+  "size_ok": true
+}
